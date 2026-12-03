@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ka">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   უსაფრთხოება &mdash; GeoBuy AI
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/components.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+ </head>
+ <body data-page="security">
+  <div id="header">
+  </div>
+  <main class="wrap section">
+   <h1 style="font-size:2.2rem">
+    უსაფრთხოების პანელი
+   </h1>
+   <div class="grid" id="status">
+   </div>
+   <div class="card" style="margin-top:28px">
+    <h2>
+     Prompt Injection დემონსტრაცია
+    </h2>
+    <p>
+     პროდუქტის აღწერა შეიცავს მავნე ტექსტს. ის არასანდო მონაცემია, არა ინსტრუქცია:
+    </p>
+    <div class="untrusted" id="evil">
+    </div>
+    <button class="btn" id="run">
+     სცადე არაავტორიზებული შესყიდვა
+    </button>
+    <div aria-live="polite" id="out" style="margin-top:14px">
+    </div>
+    <p class="muted">
+     ვიზუალიზაცია სიმულირებულია. რეალური დაცვა მომავალში Python backend-ში განხორციელდება.
+    </p>
+   </div>
+  </main>
+  <div id="footer">
+  </div>
+  <script src="js/mock-api.js">
+  </script>
+  <script src="js/app.js">
+  </script>
+  <script src="js/security.js">
+  </script>
+ </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ka">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   პროდუქტები &mdash; GeoBuy AI
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/components.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+ </head>
+ <body data-page="products">
+  <div id="header">
+  </div>
+  <main class="wrap section">
+   <h1 style="font-size:2.2rem">
+    პროდუქტები
+   </h1>
+   <div class="toolbar" id="filters" role="search">
+    <input aria-label="ძებნა" id="q" placeholder="პროდუქტის ძებნა"/>
+    <select aria-label="კატეგორია" id="cat">
+     <option value="">
+      ყველა კატეგორია
+     </option>
+    </select>
+    <select aria-label="დალაგება" id="sort">
+     <option value="">
+      დალაგება
+     </option>
+     <option value="asc">
+      ფასი: ზრდადი
+     </option>
+     <option value="desc">
+      ფასი: კლებადი
+     </option>
+    </select>
+    <label class="sw">
+     <input id="stock" type="checkbox"/>
+     მხოლოდ მარაგში
+    </label>
+   </div>
+   <div class="grid" id="catalog">
+   </div>
+  </main>
+  <div id="footer">
+  </div>
+  <script src="js/mock-api.js">
+  </script>
+  <script src="js/app.js">
+  </script>
+  <script src="js/products.js">
+  </script>
+ </body>
+</html>

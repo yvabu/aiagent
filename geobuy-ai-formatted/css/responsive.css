@@ -1,0 +1,3 @@
+@media(max-width:900px){.hero-grid,.two,.chat{grid-template-columns:1fr}.chat{height:auto}.side{display:none}.hsearch{display:none}.bar nav{overflow:auto}#feed{min-height:50vh}}
+@media(max-width:560px){.cartline{grid-template-columns:70px 1fr}.table{display:block;overflow-x:auto}.section{padding:44px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
